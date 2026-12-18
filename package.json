@@ -1,0 +1,16 @@
+{
+  "name": "donutsmp-java-afk",
+  "version": "1.0.0",
+  "description": "DonutSMP Java AFK bots with auto-reconnect and a live dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mineflayer": "^4.0.0"
+  }
+}
